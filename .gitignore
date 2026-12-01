@@ -10,7 +10,7 @@ __pycache__/
 .env
 .env.*
 .claude/settings.local.json
-CLAUDE.local.md
+*.local.md
 
 # Guida ufficiale d'esame: non ridistribuita, si scarica dal sito Anthropic (vedi README)
 exam-guide.pdf
