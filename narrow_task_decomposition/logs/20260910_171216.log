@@ -1,0 +1,165 @@
+2026-09-10 17:12:16,491 Log salvato in: <repo>/narrow_task_decomposition/logs/20260910_171216.log
+2026-09-10 17:12:16,558 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-10 17:12:38,254 
+2026-09-10 17:12:38,257 === AssistantMessage ===
+2026-09-10 17:12:38,259   [thinking] ''
+2026-09-10 17:12:38,681 
+2026-09-10 17:12:38,681 === AssistantMessage ===
+2026-09-10 17:12:38,683   [text] "I'll analyze this resume against the required skills, looking for genuine demonstrations of capability rather than just keywords."
+2026-09-10 17:12:39,223 
+2026-09-10 17:12:39,223 === AssistantMessage ===
+2026-09-10 17:12:39,224   [tool_use] id=toolu_01Jw1VMiq3pnFwdyTrkNmwC4 name=StructuredOutput input={'skills_found': ['Python', 'distributed systems', 'PostgreSQL', 'AWS'], 'skills_missing': []}
+2026-09-10 17:12:39,258 >> harness-appended UserMessage (tool results):
+2026-09-10 17:12:39,259   [tool_result] tool_use_id=toolu_01Jw1VMiq3pnFwdyTrkNmwC4 content=Structured output provided successfully
+2026-09-10 17:12:39,381 
+2026-09-10 17:12:39,381 === ResultMessage (session summary) ===
+2026-09-10 17:12:39,382 stop_reason=tool_use
+2026-09-10 17:12:39,383 num_turns=2 cost_usd=0.0380
+2026-09-10 17:12:39,383 result: {"skills_found":["Python","distributed systems","PostgreSQL","AWS"],"skills_missing":[]}
+2026-09-10 17:12:40,131 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-10 17:12:40,131 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-10 17:13:05,842 
+2026-09-10 17:13:05,845 === AssistantMessage ===
+2026-09-10 17:13:05,846   [thinking] ''
+2026-09-10 17:13:06,417 
+2026-09-10 17:13:06,417 === AssistantMessage ===
+2026-09-10 17:13:06,417   [text] "I'll analyze this resume for concerning signals across the timeline."
+2026-09-10 17:13:07,342 
+2026-09-10 17:13:07,342 === AssistantMessage ===
+2026-09-10 17:13:07,343   [tool_use] id=toolu_01UjfYTgaJYL3TChxfxBWrRD name=StructuredOutput input={'red_flags': ['Experience duration mismatch: claims 8 years total, but timeline shows 9 years (Vela 2017-2021 = 4 years; Northwind 2021-2026 = 5 years). Discrepancy suggests either inattention to detail or intentional understatement.'], 'severity': 'low'}
+2026-09-10 17:13:07,462 >> harness-appended UserMessage (tool results):
+2026-09-10 17:13:07,465   [tool_result] tool_use_id=toolu_01UjfYTgaJYL3TChxfxBWrRD content=Structured output provided successfully
+2026-09-10 17:13:07,804 
+2026-09-10 17:13:07,804 === ResultMessage (session summary) ===
+2026-09-10 17:13:07,805 stop_reason=tool_use
+2026-09-10 17:13:07,805 num_turns=2 cost_usd=0.0400
+2026-09-10 17:13:07,821 result: {"red_flags":["Experience duration mismatch: claims 8 years total, but timeline shows 9 years (Vela 2017-2021 = 4 years; Northwind 2021-2026 = 5 years). Discrepancy suggests either inattention to detail or intentional understatement."],"severity":"low"}
+2026-09-10 17:13:23,140 
+2026-09-10 17:13:23,141 === AssistantMessage ===
+2026-09-10 17:13:23,142   [thinking] ''
+2026-09-10 17:13:27,446 
+2026-09-10 17:13:27,446 === AssistantMessage ===
+2026-09-10 17:13:27,447   [text] 'Looking at this resume through the lens of a Senior Backend Engineer role (minimum 5 years expected), I need to assess both years of experience and seniority fit based on actual scope and responsibilities, not just titles.\n\n**Years of Experience:**\n- Vela Systems (2017–2021): 4 years as Software Engineer\n- Northwind Logistics (2021–present): 5 years as Senior Software Engineer\n- **Total: 8 years**, no gaps, clean transition\n\n**Seniority Assessment:**\n\nThe candidate meets the expected bar on all key dimensions:\n\n1. **System architecture** — "designed and led the migration" to a distributed, event-driven architecture (not following someone else\'s design; owned the direction)\n2. **End-to-end ownership** — order-processing platform is a core business system; responsible for a non-trivial migration on AWS with PostgreSQL\n3. **Team leadership** — mentored two engineers (demonstrates people-leadership capability beyond individual contribution)\n4. **Technical depth** — Python, PostgreSQL, AWS, event-driven patterns; 5 years in role to develop mastery\n\nThe progression is healthy: 4 years as individual contributor building foundational skills, then 5 years in a senior role with architectural and mentoring responsibilities. The scope described (platform migration, distributed systems) is solidly senior-level work, not inflated titles for IC roles.\n\n**Verdict:** This candidate meets the expectations for a Senior Backend Engineer. They have the years required, are at the right title level, and have demonstrated the core senior responsibilities (architecture, ownership, mentorship). They are well-qualified.'
+2026-09-10 17:13:28,012 
+2026-09-10 17:13:28,012 === AssistantMessage ===
+2026-09-10 17:13:28,013   [tool_use] id=toolu_01RuNrt3qHFXZc6vhmpdk1FY name=StructuredOutput input={'years_experience': 8, 'seniority_match': 'meets', 'rationale': '8 years total backend experience with 5 years in demonstrated senior role; designed platform migration to distributed architecture and mentored engineers.'}
+2026-09-10 17:13:28,726 >> harness-appended UserMessage (tool results):
+2026-09-10 17:13:28,726   [tool_result] tool_use_id=toolu_01RuNrt3qHFXZc6vhmpdk1FY content=Structured output provided successfully
+2026-09-10 17:13:28,803 
+2026-09-10 17:13:28,804 === ResultMessage (session summary) ===
+2026-09-10 17:13:28,805 stop_reason=tool_use
+2026-09-10 17:13:28,806 num_turns=2 cost_usd=0.0492
+2026-09-10 17:13:28,807 result: {"years_experience":8,"seniority_match":"meets","rationale":"8 years total backend experience with 5 years in demonstrated senior role; designed platform migration to distributed architecture and mentored engineers."}
+2026-09-10 17:13:29,896 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-10 17:14:00,097 
+2026-09-10 17:14:00,101 === AssistantMessage ===
+2026-09-10 17:14:00,103   [thinking] ''
+2026-09-10 17:14:00,121 
+2026-09-10 17:14:00,122 === AssistantMessage ===
+2026-09-10 17:14:00,123   [tool_use] id=toolu_01VTFZ7sJehW5UspAjFJim6e name=StructuredOutput input={'skills_found': ['Python'], 'skills_missing': ['distributed systems', 'PostgreSQL', 'AWS']}
+2026-09-10 17:14:00,259 >> harness-appended UserMessage (tool results):
+2026-09-10 17:14:00,260   [tool_result] tool_use_id=toolu_01VTFZ7sJehW5UspAjFJim6e content=Structured output provided successfully
+2026-09-10 17:14:00,403 
+2026-09-10 17:14:00,409 === ResultMessage (session summary) ===
+2026-09-10 17:14:00,409 stop_reason=tool_use
+2026-09-10 17:14:00,410 num_turns=2 cost_usd=0.0186
+2026-09-10 17:14:00,411 result: {"skills_found":["Python"],"skills_missing":["distributed systems","PostgreSQL","AWS"]}
+2026-09-10 17:14:01,584 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-10 17:14:22,546 
+2026-09-10 17:14:22,548 === AssistantMessage ===
+2026-09-10 17:14:22,549   [thinking] ''
+2026-09-10 17:14:22,917 
+2026-09-10 17:14:22,917 === AssistantMessage ===
+2026-09-10 17:14:22,918   [text] "I'll analyze this resume against the four required skills."
+2026-09-10 17:14:23,158 
+2026-09-10 17:14:23,159 === AssistantMessage ===
+2026-09-10 17:14:23,160   [tool_use] id=toolu_01JgXnMgZEyHejmTTF1V7rZR name=StructuredOutput input={'skills_found': ['Python', 'distributed systems', 'PostgreSQL', 'AWS'], 'skills_missing': []}
+2026-09-10 17:14:23,661 >> harness-appended UserMessage (tool results):
+2026-09-10 17:14:23,662   [tool_result] tool_use_id=toolu_01JgXnMgZEyHejmTTF1V7rZR content=Structured output provided successfully
+2026-09-10 17:14:24,146 
+2026-09-10 17:14:24,147 === ResultMessage (session summary) ===
+2026-09-10 17:14:24,147 stop_reason=tool_use
+2026-09-10 17:14:24,148 num_turns=2 cost_usd=0.0196
+2026-09-10 17:14:24,149 result: {"skills_found":["Python","distributed systems","PostgreSQL","AWS"],"skills_missing":[]}
+2026-09-10 17:14:25,485 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-10 17:14:25,614 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-10 17:14:48,567 
+2026-09-10 17:14:48,571 === AssistantMessage ===
+2026-09-10 17:14:48,572   [thinking] ''
+2026-09-10 17:14:49,527 
+2026-09-10 17:14:49,527 === AssistantMessage ===
+2026-09-10 17:14:49,527   [tool_use] id=toolu_01Lt1NqYenceWBFtfDiLG1X4 name=StructuredOutput input={'years_experience': 8, 'seniority_match': 'exceeds', 'rationale': 'Sole architect of distributed microservices migration, end-to-end PostgreSQL data layer ownership, team on-call leadership, and active mentorship of junior engineers — clear senior-level scope despite lacking the title bump.'}
+2026-09-10 17:14:49,539 >> harness-appended UserMessage (tool results):
+2026-09-10 17:14:49,539   [tool_result] tool_use_id=toolu_01Lt1NqYenceWBFtfDiLG1X4 content=Structured output provided successfully
+2026-09-10 17:14:49,560 
+2026-09-10 17:14:49,560 === ResultMessage (session summary) ===
+2026-09-10 17:14:49,560 stop_reason=tool_use
+2026-09-10 17:14:49,560 num_turns=2 cost_usd=0.0208
+2026-09-10 17:14:49,560 result: {"years_experience":8,"seniority_match":"exceeds","rationale":"Sole architect of distributed microservices migration, end-to-end PostgreSQL data layer ownership, team on-call leadership, and active mentorship of junior engineers — clear senior-level scope despite lacking the title bump."}
+2026-09-10 17:14:49,825 
+2026-09-10 17:14:49,825 === AssistantMessage ===
+2026-09-10 17:14:49,825   [thinking] ''
+2026-09-10 17:14:54,442 
+2026-09-10 17:14:54,443 === AssistantMessage ===
+2026-09-10 17:14:54,443   [text] 'Looking at this resume, I\'ll analyze the timeline for concerning signals:\n\n## Key Finding: **Date Math Inconsistency**\n\n**Red Flag: Start date and tenure don\'t align**\n- Claims: "2016-present" *and* "8 years"\n- Reality: As of today (2026-09-10), 2016 to 2026 = ~**10 years**, not 8\n- This gap is significant and suggests either:\n  - Actual start date is 2018 (not 2016), or\n  - Duration is incorrectly stated\n\nThis discrepancy signals sloppy attention to detail or misrepresentation—both concerning in a technical resume.\n\n---\n\n## Secondary Signal (Context, Not Definitive): **Title Stagnation vs. Scope Expansion**\n\nThe candidate held the title "Software Engineer" for the full tenure while accruing:\n- Architect role (microservices redesign)\n- Data layer ownership (full PostgreSQL stack)\n- Team leadership (on-call rotation)\n- Mentorship (2 engineers)\n\nThis *could* indicate legitimate company culture (flat titles), but it\'s also worth exploring:\n- Why no title progression despite clear seniority?\n- Could mask job satisfaction issues or undervaluation\n- Doesn\'t correlate with typical career trajectories at comparable companies\n\n---\n\n## What Is **Not** Flagged Here\n\n- No job-hopping (single employer, long tenure)\n- No employment gaps\n- Claims are verifiable in structure (specific, concrete)\n- Mentorship timeline (last 2 years) is plausible even at 8 or 10 years tenure\n\n---\n\n## Recommendation\n\n**Verify the employment dates directly** before proceeding. The 2016 vs. "8 years" mismatch needs immediate clarification—it\'s the primary red flag.'
+2026-09-10 17:14:55,769 
+2026-09-10 17:14:55,769 === AssistantMessage ===
+2026-09-10 17:14:55,770   [tool_use] id=toolu_01ADjxePeKnWgpQDhhVHmQZL name=StructuredOutput input={'severity': 'high', 'red_flags': ['Start date (2016) and tenure (8 years) are mathematically inconsistent; as of Sept 2026, 2016-present = ~10 years. Suggests either wrong start date, wrong duration, or careless resume preparation.', "No title progression ('Software Engineer' for 8+ years) despite taking on architect, leadership, and mentorship roles—worth exploring in background check to rule out retention/satisfaction issues."]}
+2026-09-10 17:14:55,786 >> harness-appended UserMessage (tool results):
+2026-09-10 17:14:55,786   [tool_result] tool_use_id=toolu_01ADjxePeKnWgpQDhhVHmQZL content=Structured output provided successfully
+2026-09-10 17:14:55,803 
+2026-09-10 17:14:55,804 === ResultMessage (session summary) ===
+2026-09-10 17:14:55,804 stop_reason=tool_use
+2026-09-10 17:14:55,804 num_turns=2 cost_usd=0.0245
+2026-09-10 17:14:55,804 result: {"severity":"high","red_flags":["Start date (2016) and tenure (8 years) are mathematically inconsistent; as of Sept 2026, 2016-present = ~10 years. Suggests either wrong start date, wrong duration, or careless resume preparation.","No title progression ('Software Engineer' for 8+ years) despite taking on architect, leadership, and mentorship roles—worth exploring in background check to rule out retention/satisfaction issues."]}
+2026-09-10 17:14:56,288 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-10 17:15:15,299 
+2026-09-10 17:15:15,300 === AssistantMessage ===
+2026-09-10 17:15:15,301   [thinking] ''
+2026-09-10 17:15:17,853 
+2026-09-10 17:15:17,853 === AssistantMessage ===
+2026-09-10 17:15:17,854   [text] 'Looking at the resume against the required skills:\n\n**Analysis:**\n\nThe resume explicitly claims **"7 years of experience with Python, distributed systems, AWS and PostgreSQL"** across multiple companies. This covers all four required skills directly.\n\nWhile the resume lacks specific examples of concrete projects or achievements using these technologies (which would be stronger evidence), it does assert demonstrated experience in all four areas across a multi-company career.\n\n**Credibility note** (not part of skill evaluation): There is a factual red flag—a certification dated 2015 from a provider founded in 2018—which raises questions about resume accuracy. However, that doesn\'t speak to whether the skill evidence is *present* or *absent*, only to its trustworthiness. The skills are claimed; the question of whether the candidate truly possesses them at the claimed level is a hiring/credibility decision, not a skill-matching one.'
+2026-09-10 17:15:18,297 
+2026-09-10 17:15:18,298 === AssistantMessage ===
+2026-09-10 17:15:18,298   [tool_use] id=toolu_019EHvLgFo71VsYcJkQR34eQ name=StructuredOutput input={'skills_found': ['Python', 'distributed systems', 'PostgreSQL', 'AWS'], 'skills_missing': []}
+2026-09-10 17:15:18,312 >> harness-appended UserMessage (tool results):
+2026-09-10 17:15:18,312   [tool_result] tool_use_id=toolu_019EHvLgFo71VsYcJkQR34eQ content=Structured output provided successfully
+2026-09-10 17:15:18,378 
+2026-09-10 17:15:18,379 === ResultMessage (session summary) ===
+2026-09-10 17:15:18,379 stop_reason=tool_use
+2026-09-10 17:15:18,379 num_turns=2 cost_usd=0.0247
+2026-09-10 17:15:18,379 result: {"skills_found":["Python","distributed systems","PostgreSQL","AWS"],"skills_missing":[]}
+2026-09-10 17:15:18,957 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-10 17:15:18,958 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-10 17:15:32,574 
+2026-09-10 17:15:32,575 === AssistantMessage ===
+2026-09-10 17:15:32,575   [thinking] ''
+2026-09-10 17:15:35,477 
+2026-09-10 17:15:35,477 === AssistantMessage ===
+2026-09-10 17:15:35,477   [thinking] ''
+2026-09-10 17:15:38,830 
+2026-09-10 17:15:38,831 === AssistantMessage ===
+2026-09-10 17:15:38,831   [text] 'Looking at this resume timeline, I\'ve identified several concerning signals with clear correlations that compound a credibility problem:\n\n## Critical Findings\n\n**1. Impossible Certification Date (Verifiable Fraud)**\n- Claims "Certified AWS Distributed Systems Architect (2015)"\n- Training provider founded 2018\n- This is factually impossible — certification cannot predate the issuing organization by 3 years\n- This is not ambiguous or subject to interpretation; it\'s a demonstrable falsehood\n\n**2. Severe Job-Hopping Pattern**\n- 5 companies in 4 years = averaging 9.6 months per role (within the stated 6–10 month range, but every single position)\n- Every job ended at the short end of typical ramp-up; suggests either involuntary separations or inability to commit\n- No roles lasted long enough for meaningful impact or career progression narrative\n\n**3. Unexplained 14-Month Gap (Most Recent)**\n- Positioned immediately before current resume submission\n- No explanation offered; significant duration for a candidate actively job-seeking\n- Follows the job-hopping pattern, raising questions about termination vs. voluntary exit\n- Gap + rapid prior churn suggests possible employability issues or hidden departures\n\n**4. Unaccounted 3-Year Discrepancy**\n- Claims "7 years of experience" but only 4 years of job history detailed (5 companies)\n- Where are the other 3 years? If earlier roles existed, they\'re omitted entirely\n- Either experience claim is inflated, or resume is incomplete/selective in what\'s disclosed\n\n## Correlation Pattern\nThese signals don\'t exist in isolation:\n- The **impossible certification** suggests either intentional fraud or extreme carelessness with factual claims\n- Combined with **undisclosed job gap** and **every role < 1 year**, it creates a pattern of inconsistency and missing context\n- The **7-year vs. 4-year discrepancy** suggests selective representation of history\n- **Together**: history is either incomplete, dishonest, or poorly managed\n\n## Severity Assessment\nThe certification issue alone disqualifies from trust on stated credentials. The pattern of job instability + undisclosed gap + vague dates suggests deliberate omission or fabrication rather than innocent gaps.'
+2026-09-10 17:15:40,431 
+2026-09-10 17:15:40,431 === AssistantMessage ===
+2026-09-10 17:15:40,432   [tool_use] id=toolu_01Dm1NnqUGYVXh1M153k16xF name=StructuredOutput input={'red_flags': ['Certification dated 2015 from organization founded 2018 — impossible; indicates fabrication or fraud', '5 companies in 4 years with no role exceeding 10 months — severe job-hopping pattern with no explanation for exits', '14-month unexplained employment gap immediately preceding resume submission — follows job-hopping period', 'Claims 7 years experience but only 4 years of documented job history — 3-year discrepancy unaccounted for', 'Pattern of incomplete/selective disclosure combined with verifiable false date suggests credibility problem across entire timeline'], 'severity': 'high'}
+2026-09-10 17:15:40,455 >> harness-appended UserMessage (tool results):
+2026-09-10 17:15:40,456   [tool_result] tool_use_id=toolu_01Dm1NnqUGYVXh1M153k16xF content=Structured output provided successfully
+2026-09-10 17:15:40,462 
+2026-09-10 17:15:40,462 === AssistantMessage ===
+2026-09-10 17:15:40,462   [text] 'Looking at this resume, I need to assess years of experience and seniority fit for a Senior Backend Engineer role (minimum 5 years expected).\n\n## Key Observations\n\n**Years of experience claimed:** 7 years across Python, distributed systems, AWS, PostgreSQL\n\n**Critical issues:**\n\n1. **Job tenure pattern:** 5 companies in 4 years = ~8–10 months per stay on average. This is not horizontal breadth across a stable career; it\'s instability that suggests either contract work (reasonable in some contexts) or repeated departures/terminations (concerning for a senior role).\n\n2. **Scope and responsibility:** The resume does not describe:\n   - What systems were architected or owned\n   - Scale of impact or team size managed\n   - Evidence of leadership, mentoring, or architectural decision-making\n   - Why each role ended\n   - What was built end-to-end\n\n3. **Credential integrity issue:** "Certified AWS Distributed Systems Architect (2015)" from a provider founded in 2018 is factually impossible. This is either fabrication or extreme carelessness—both serious for senior-level trust.\n\n4. **Unexplained 14-month gap:** Context matters. Contract work, sabbatical, health, or job search are all understandable; silence raises flags.\n\n**Seniority assessment:**\n\nA Senior Backend Engineer role expects someone who can:\n- Own systems end-to-end with multi-year tenure\n- Lead or mentor others\n- Make architectural decisions with lasting impact\n- Demonstrate reliability and integrity\n\nThe resume shows job-hopping without demonstrated depth of ownership, plus a false credential. While 7 years meets the baseline requirement numerically, the pattern and lack of substantive scope information suggest mid-level capabilities with seniority-level years—not a genuine senior match.'
+2026-09-10 17:15:40,472 
+2026-09-10 17:15:40,473 === ResultMessage (session summary) ===
+2026-09-10 17:15:40,473 stop_reason=tool_use
+2026-09-10 17:15:40,473 num_turns=2 cost_usd=0.0230
+2026-09-10 17:15:40,473 result: {"red_flags":["Certification dated 2015 from organization founded 2018 — impossible; indicates fabrication or fraud","5 companies in 4 years with no role exceeding 10 months — severe job-hopping pattern with no explanation for exits","14-month unexplained employment gap immediately preceding resume submission — follows job-hopping period","Claims 7 years experience but only 4 years of documented job history — 3-year discrepancy unaccounted for","Pattern of incomplete/selective disclosure combined with verifiable false date suggests credibility problem across entire timeline"],"severity":"high"}
+2026-09-10 17:15:41,675 
+2026-09-10 17:15:41,676 === AssistantMessage ===
+2026-09-10 17:15:41,676   [tool_use] id=toolu_019p59onXtvbQcqTMmWtEnsB name=StructuredOutput input={'years_experience': 7, 'seniority_match': 'below', 'rationale': '7 years meets the baseline, but short tenure across 5 companies (6–10 months each), no demonstrated scope of architectural ownership, and a credential dated before its issuing organization existed suggest mid-level depth despite senior-level years.'}
+2026-09-10 17:15:41,698 >> harness-appended UserMessage (tool results):
+2026-09-10 17:15:41,698   [tool_result] tool_use_id=toolu_019p59onXtvbQcqTMmWtEnsB content=Structured output provided successfully
+2026-09-10 17:15:41,726 
+2026-09-10 17:15:41,726 === ResultMessage (session summary) ===
+2026-09-10 17:15:41,727 stop_reason=tool_use
+2026-09-10 17:15:41,727 num_turns=2 cost_usd=0.0231
+2026-09-10 17:15:41,727 result: {"years_experience":7,"seniority_match":"below","rationale":"7 years meets the baseline, but short tenure across 5 companies (6–10 months each), no demonstrated scope of architectural ownership, and a credential dated before its issuing organization existed suggest mid-level depth despite senior-level years."}

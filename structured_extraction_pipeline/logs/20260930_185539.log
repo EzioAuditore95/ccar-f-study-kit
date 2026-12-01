@@ -1,0 +1,31 @@
+2026-09-30 18:55:39,799 Log salvato in: <repo>/structured_extraction_pipeline/logs/20260930_185539.log
+2026-09-30 18:55:39,807 Using bundled Claude Code CLI: /opt/anaconda3/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-30 18:55:39,808 Using bundled Claude Code CLI: /opt/anaconda3/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-30 18:55:39,808 Using bundled Claude Code CLI: /opt/anaconda3/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-30 18:55:39,808 Using bundled Claude Code CLI: /opt/anaconda3/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-30 18:55:39,809 Using bundled Claude Code CLI: /opt/anaconda3/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-30 18:55:39,809 Using bundled Claude Code CLI: /opt/anaconda3/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-30 18:55:39,809 Using bundled Claude Code CLI: /opt/anaconda3/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-30 18:55:39,810 Using bundled Claude Code CLI: /opt/anaconda3/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+2026-09-30 18:56:10,125 
+=== Estrazione CON esempi few-shot, 8 documenti, costo $0.2059
+2026-09-30 18:56:10,126 
+--- Per documento (CONCETTI 2, 4, 6)
+2026-09-30 18:56:10,126 cn_001    tentativi=1 valida=True tipo=other data=2026-09-20 iva=IT01234567890 totale=89.00/89.00 conflitto=False rinnovo=None -> REVISIONE: unexpected document type: credit note
+2026-09-30 18:56:10,126 ctr_001   tentativi=1 valida=True tipo=contract data=2026-09-01 iva=IT44455566677 totale=6000.00/6000.00 conflitto=False rinnovo=None -> automatica
+2026-09-30 18:56:10,126 ctr_002   tentativi=1 valida=True tipo=contract data=2026-01-15 iva=IE9876543X totale=None/None conflitto=False rinnovo=2027-01-15 -> automatica
+2026-09-30 18:56:10,126 inv_001   tentativi=1 valida=True tipo=invoice data=2026-09-14 iva=IT01234567890 totale=145.00/145.00 conflitto=False rinnovo=None -> automatica
+2026-09-30 18:56:10,126 inv_002   tentativi=1 valida=True tipo=invoice data=2026-03-12 iva=IT09876543210 totale=300.00/300.00 conflitto=False rinnovo=None -> automatica
+2026-09-30 18:56:10,126 inv_003   tentativi=1 valida=True tipo=invoice data=2026-08-30 iva=IT05556667778 totale=208.00/198.00 conflitto=True rinnovo=None -> REVISIONE: source totals disagree
+2026-09-30 18:56:10,126 inv_004   tentativi=1 valida=True tipo=invoice data=2026-09-02 iva=None totale=160.00/160.00 conflitto=False rinnovo=None -> automatica
+2026-09-30 18:56:10,126 rcpt_001  tentativi=1 valida=True tipo=receipt data=2026-09-21 iva=IT11122233344 totale=8.00/8.00 conflitto=False rinnovo=None -> automatica
+2026-09-30 18:56:10,126 
+--- Accuratezza (CONCETTO 7): complessiva 48/48 = 100%
+2026-09-30 18:56:10,127 per tipo di documento: contract 12/12, invoice 24/24, other 6/6, receipt 6/6
+2026-09-30 18:56:10,127 per campo: conflict_detected 8/8, document_date 8/8, document_type 8/8, renewal_date 8/8, stated_total 8/8, vat_number 8/8
+2026-09-30 18:56:10,127 
+--- Revisione umana e campionamento (CONCETTI 6-7)
+2026-09-30 18:56:10,127 approvate in automatico: ['ctr_001', 'ctr_002', 'inv_001', 'inv_002', 'inv_004', 'rcpt_001']
+2026-09-30 18:56:10,127 campione stratificato da rivedere comunque: ['ctr_002', 'inv_002', 'rcpt_001']
+2026-09-30 18:56:10,127 soglia calibrata su questo set etichettato (precisione 95%): 0.95
+2026-09-30 18:56:10,129 risultati completi salvati in <repo>/structured_extraction_pipeline/logs/results_few_shot.json

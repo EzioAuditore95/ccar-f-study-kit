@@ -1,0 +1,58 @@
+# Esempio di pipeline GitHub Actions per la review automatica delle PR.
+# NON è attivo: in un repository vero starebbe in .github/workflows/.
+# Vedi CONCETTI.md, sezione 8.
+
+name: claude-review
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+
+      # I finding già pubblicati sulla PR (da un commit precedente) vengono
+      # scaricati, per riportare solo problemi nuovi o ancora aperti.
+      - name: Download previous findings
+        run: gh pr view ${{ github.event.pull_request.number }} --json comments > prior_comments.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      # -p: non interattivo (senza, il job resta appeso in attesa di input).
+      # --output-format json + --json-schema: finding leggibili dalla macchina.
+      # I criteri di review arrivano dal CLAUDE.md del repository.
+      - name: Review
+        run: |
+          claude -p "Review the files changed in this PR (git diff origin/${{ github.base_ref }}...HEAD). \
+            Previously posted findings are in prior_comments.json: report only new or still-unaddressed issues." \
+            --output-format json \
+            --json-schema "$(cat .github/review-findings.schema.json)" \
+            --setting-sources project \
+            --allowedTools "Read" "Grep" "Glob" "Bash(git diff:*)" \
+            > review.json
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      # Un commento inline per finding: jq legge structured_output, niente parsing di prosa.
+      - name: Post inline comments
+        run: |
+          jq -c '.structured_output.findings[] | select(.prior_id == null)' review.json | while read -r f; do
+            gh api repos/${{ github.repository }}/pulls/${{ github.event.pull_request.number }}/comments \
+              -f body="$(echo "$f" | jq -r '"[\(.severity)] \(.message)"')" \
+              -f path="$(echo "$f" | jq -r .file)" \
+              -F line="$(echo "$f" | jq -r .line)" \
+              -f commit_id="${{ github.event.pull_request.head.sha }}"
+          done
+        env:
+          GH_TOKEN: ${{ github.token }}

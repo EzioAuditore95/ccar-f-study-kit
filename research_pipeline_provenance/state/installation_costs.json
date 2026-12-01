@@ -1,0 +1,32 @@
+{
+  "subtopic": "installation costs",
+  "status": "partial",
+  "findings": [
+    {
+      "claim": "A typical air-to-water heat pump installation costs between 8,000 and 14,000 euros before incentives",
+      "evidence_excerpt": "A typical air-to-water heat pump installation costs between 8,000 and 14,000 euros before incentives.",
+      "source_title": "What a heat pump really costs",
+      "publisher": "Consumer Energy Council",
+      "source_url": "https://consumer-energy.example/install-costs",
+      "publication_date": "2025-09-01",
+      "method_note": "Range provided; specific methodology not detailed in available text"
+    }
+  ],
+  "conflicts": [],
+  "error": {
+    "failure_type": "limited_search_results",
+    "attempted_queries": [
+      "heat pump installation costs Europe",
+      "European heat pump installation cost residential 2024 2025",
+      "heat pump installation expenses adoption Europe",
+      "heat pump installation cost per country Europe breakdown",
+      "\"installation costs\" heat pump Europe average price retrofit"
+    ],
+    "partial_results_count": 1,
+    "alternatives": [
+      "country-specific installation cost data",
+      "air-source vs ground-source heat pump cost differences",
+      "new construction vs retrofit installation costs"
+    ]
+  }
+}

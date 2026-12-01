@@ -1,0 +1,5 @@
+# Dipendenze comuni a tutti i task (ogni task ha anche il proprio requirements.txt)
+claude-agent-sdk
+anthropic
+mcp>=2
+pydantic>=2

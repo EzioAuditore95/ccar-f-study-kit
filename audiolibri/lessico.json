@@ -1,0 +1,421 @@
+{
+ "_nota": "Sostituzioni di pronuncia applicate solo all'audio, in ordine. Ogni voce: [regex, sostituzione]. I copioni restano scritti normalmente.",
+ "regole": [
+  [
+   "~/\\.claude\\.json",
+   "tilde punto claude punto gèison"
+  ],
+  [
+   "~/\\.claude/",
+   "tilde punto claude barra "
+  ],
+  [
+   "~/",
+   "tilde barra "
+  ],
+  [
+   "\\.\\./",
+   "punto punto barra "
+  ],
+  [
+   "\\$\\{(\\w+)\\}",
+   "dollaro graffa \\1"
+  ],
+  [
+   "\\bresponse\\.",
+   "response punto "
+  ],
+  [
+   "CLAUDE\\.md",
+   "claude punto emme di"
+  ],
+  [
+   "CONCETTI\\.md",
+   "concetti punto emme di"
+  ],
+  [
+   "PIANO_STUDIO\\.md",
+   "piano studio punto emme di"
+  ],
+  [
+   "SKILL\\.md",
+   "skill punto emme di"
+  ],
+  [
+   "settings(\\.local)?\\.json",
+   "settings punto gèison"
+  ],
+  [
+   "\\.mcp\\.json",
+   "punto emme ci pi punto gèison"
+  ],
+  [
+   "\\.claude/",
+   "cartella punto claude, "
+  ],
+  [
+   "(\\w+)\\.py\\b",
+   "\\1 punto pai"
+  ],
+  [
+   "\\.md\\b",
+   " punto emme di"
+  ],
+  [
+   "stop_reason",
+   "stop rìson"
+  ],
+  [
+   "end_turn",
+   "end tèrn"
+  ],
+  [
+   "tool_use",
+   "tul iùs"
+  ],
+  [
+   "tool_result",
+   "tul risàlt"
+  ],
+  [
+   "max_tokens",
+   "max tòchens"
+  ],
+  [
+   "pause_turn",
+   "pòs tèrn"
+  ],
+  [
+   "is_error",
+   "is èrror"
+  ],
+  [
+   "tool_choice",
+   "tul ciòis"
+  ],
+  [
+   "allowed_tools",
+   "allàud tuls"
+  ],
+  [
+   "disallowed_tools",
+   "disallàud tuls"
+  ],
+  [
+   "permission_mode",
+   "permìscion mod"
+  ],
+  [
+   "structured_output",
+   "strùcciurd àutput"
+  ],
+  [
+   "output_format",
+   "àutput fòrmat"
+  ],
+  [
+   "fork_session",
+   "fork sèscion"
+  ],
+  [
+   "context: fork",
+   "context fork"
+  ],
+  [
+   "AssistantMessage",
+   "assìstant mèssage"
+  ],
+  [
+   "ResultMessage",
+   "risàlt mèssage"
+  ],
+  [
+   "ClaudeAgentOptions",
+   "claud èigent òpscions"
+  ],
+  [
+   "PreToolUse",
+   "pri tul iùs"
+  ],
+  [
+   "PostToolUse",
+   "post tul iùs"
+  ],
+  [
+   "query\\(\\)",
+   "quèri"
+  ],
+  [
+   "async def",
+   "ascinc def"
+  ],
+  [
+   "asyncio\\.gather",
+   "ascinc ai o gàder"
+  ],
+  [
+   "asyncio",
+   "ascinc ai o"
+  ],
+  [
+   "await",
+   "euèit"
+  ],
+  [
+   "Pydantic",
+   "paidàntic"
+  ],
+  [
+   "claude -p",
+   "claude meno pi"
+  ],
+  [
+   "--output-format",
+   "output format"
+  ],
+  [
+   "--json-schema",
+   "gèison schema"
+  ],
+  [
+   "==",
+   " uguale a "
+  ],
+  [
+   "!=",
+   " diverso da "
+  ],
+  [
+   "->",
+   " freccia "
+  ],
+  [
+   "→",
+   ", poi "
+  ],
+  [
+   "=\\[\\]",
+   " uguale a lista vuota"
+  ],
+  [
+   "\\{(\\w+): \\[\\]\\}",
+   "\\1 lista vuota"
+  ],
+  [
+   "(?<=\\w)=(?=[\\w\\[\\(\\{'])",
+   " uguale a "
+  ],
+  [
+   "(^|\\s)/(\\w)",
+   "\\1comando \\2"
+  ],
+  [
+   "(\\w)/(\\w)",
+   "\\1 \\2"
+  ],
+  [
+   "(?<!\\w)--(\\w)",
+   "\\1"
+  ],
+  [
+   "(\\d)\\.(\\d{3})(?!\\d)",
+   "\\1\\2"
+  ],
+  [
+   "(\\d)\\.(\\d)",
+   "\\1 punto \\2"
+  ],
+  [
+   "[\\[\\]\\{\\}]",
+   ""
+  ],
+  [
+   "\\bAgent SDK\\b",
+   "èigent esse di cappa"
+  ],
+  [
+   "\\bSDK\\b",
+   "esse di cappa"
+  ],
+  [
+   "\\bAPI\\b",
+   "a pi ài"
+  ],
+  [
+   "\\bMCP\\b",
+   "emme ci pi"
+  ],
+  [
+   "\\bJSON\\b",
+   "gèison"
+  ],
+  [
+   "\\bCLI\\b",
+   "ci elle ài"
+  ],
+  [
+   "\\bCI\\b",
+   "ci ài"
+  ],
+  [
+   "\\bPR\\b",
+   "pull request"
+  ],
+  [
+   "\\bLLM\\b",
+   "elle elle emme"
+  ],
+  [
+   "\\bURL\\b",
+   "u erre elle"
+  ],
+  [
+   "\\bHTML\\b",
+   "acca ti emme elle"
+  ],
+  [
+   "\\bID\\b",
+   "ài di"
+  ],
+  [
+   "\\bTS\\b",
+   "task statement"
+  ],
+  [
+   "\\bCCAR-F\\b",
+   "ci ci a erre effe"
+  ],
+  [
+   "\\bRAG\\b",
+   "rag"
+  ],
+  [
+   "\\bhub-and-spoke\\b",
+   "hab and spòk"
+  ],
+  [
+   "\\bsubagent(i|s)?\\b",
+   "sab èigent"
+  ],
+  [
+   "\\bcoordinator\\b",
+   "coordinèitor"
+  ],
+  [
+   "\\bworker\\b",
+   "uòrker"
+  ],
+  [
+   "\\bhook\\b",
+   "huk"
+  ],
+  [
+   "\\bhooks\\b",
+   "huks"
+  ],
+  [
+   "\\bprompt\\b",
+   "prompt"
+  ],
+  [
+   "\\bsystem prompt\\b",
+   "sìstem prompt"
+  ],
+  [
+   "\\btool\\b",
+   "tul"
+  ],
+  [
+   "\\btools\\b",
+   "tuls"
+  ],
+  [
+   "\\bbuilt-in\\b",
+   "bilt in"
+  ],
+  [
+   "\\bfew-shot\\b",
+   "fiù sciot"
+  ],
+  [
+   "\\bbatch\\b",
+   "bacc"
+  ],
+  [
+   "\\bBatch\\b",
+   "bacc"
+  ],
+  [
+   "\\bretry\\b",
+   "ritrài"
+  ],
+  [
+   "\\bbackstop\\b",
+   "bèckstop"
+  ],
+  [
+   "\\bhandoff\\b",
+   "hèndoff"
+  ],
+  [
+   "\\bescalation\\b",
+   "escalèiscion"
+  ],
+  [
+   "\\brouting\\b",
+   "rùting"
+  ],
+  [
+   "\\bplan mode\\b",
+   "plan mod"
+  ],
+  [
+   "\\bskill\\b",
+   "skill"
+  ],
+  [
+   "\\bClaude Code\\b",
+   "claud cod"
+  ],
+  [
+   "\\bClaude\\b",
+   "claud"
+  ],
+  [
+   "\\bAnthropic\\b",
+   "antròpic"
+  ],
+  [
+   "\\bHaiku\\b",
+   "hàiku"
+  ],
+  [
+   "\\bOpus\\b",
+   "òpus"
+  ],
+  [
+   "\\bSonnet\\b",
+   "sònnet"
+  ],
+  [
+   "(\\d+)%",
+   "\\1 per cento"
+  ],
+  [
+   "\\$(\\d)",
+   "\\1 dollari "
+  ],
+  [
+   "([a-z])([A-Z])",
+   "\\1 \\2"
+  ],
+  [
+   "_",
+   " "
+  ],
+  [
+   "[«»\"`]",
+   ""
+  ]
+ ]
+}

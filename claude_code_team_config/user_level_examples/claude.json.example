@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sql-scratch": {
+      "command": "npx",
+      "args": ["-y", "@example/experimental-sql-mcp"],
+      "env": {
+        "SCRATCH_DB_URL": "${SCRATCH_DB_URL}"
+      }
+    }
+  }
+}

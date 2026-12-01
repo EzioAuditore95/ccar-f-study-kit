@@ -1,0 +1,10 @@
+INVOICE #A-7781
+Issuer: Tipografia Moretti S.n.c. (VAT IT05556667778)
+Date: 2026-08-30
+
+Items:
+- Business cards, 500 pcs ........ 2 x 45.00 = 90.00
+- Letterhead paper, 1000 sheets ... 1 x 70.00 = 70.00
+- Envelopes, 500 pcs .............. 1 x 38.00 = 38.00
+
+TOTAL DUE: EUR 208.00

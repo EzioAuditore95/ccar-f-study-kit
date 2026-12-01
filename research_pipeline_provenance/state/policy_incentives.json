@@ -1,0 +1,30 @@
+{
+  "subtopic": "policy incentives",
+  "status": "partial",
+  "findings": [
+    {
+      "claim": "Italy's Conto Termico scheme covers up to 65% of eligible heat pump costs for households.",
+      "evidence_excerpt": "Italy's Conto Termico scheme covers up to 65% of eligible heat pump costs for households.",
+      "source_title": "Conto Termico: scheme summary",
+      "publisher": "GSE (Italy)",
+      "source_url": "https://gse.example/conto-termico-summary",
+      "publication_date": "2025-02-10",
+      "method_note": "Government scheme documentation; coverage rate applies to eligible household installations"
+    }
+  ],
+  "conflicts": [],
+  "error": {
+    "failure_type": "timeout",
+    "attempted_queries": [
+      "Europe heat pump adoption policy incentives subsidies",
+      "EU heat pump policy support mechanisms incentive programs",
+      "European countries heat pump grants tax credits policy incentives",
+      "heat pump policy incentives France Germany EU renewable energy directive"
+    ],
+    "partial_results_count": 1,
+    "alternatives": [
+      "search a single country's scheme by name",
+      "use an official government source directly"
+    ]
+  }
+}

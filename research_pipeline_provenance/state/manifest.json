@@ -1,0 +1,10 @@
+{
+  "topic": "The state of heat pump adoption in Europe",
+  "completed": {
+    "share of building heating": "share_of_building_heating.json",
+    "sales trend in 2024": "sales_trend_in_2024.json",
+    "policy incentives": "policy_incentives.json",
+    "installation costs": "installation_costs.json"
+  },
+  "updated_at": "2026-11-05T10:45:34+00:00"
+}

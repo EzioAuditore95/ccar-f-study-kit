@@ -1,0 +1,55 @@
+{
+  "subtopic": "sales trend in 2024",
+  "status": "ok",
+  "findings": [
+    {
+      "claim": "Heat pump sales across 21 European countries tracked by EHPA fell 21% in 2024 compared with 2023",
+      "evidence_excerpt": "Heat pump sales across the 21 European countries we track fell 21% in 2024 compared with 2023. The decline was steepest in Germany and Italy, where subsidy schemes were revised.",
+      "source_title": "European Heat Pump Market Report 2025",
+      "publisher": "European Heat Pump Association",
+      "source_url": "https://ehpa.example/market-report-2025",
+      "publication_date": "2025-05-12",
+      "method_note": "Tracking of 21 European countries; year-on-year comparison 2024 vs 2023"
+    },
+    {
+      "claim": "Heat pump sales in 14 EU markets dropped 17% in 2024",
+      "evidence_excerpt": "Our tracking of 14 EU markets shows heat pump sales dropped 17% in 2024. Nordic markets, which we do not cover, are excluded from this figure.",
+      "source_title": "Heat pump slowdown: what the 2024 numbers say",
+      "publisher": "EnergyWatch",
+      "source_url": "https://energywatch.example/heat-pump-slowdown",
+      "publication_date": "2025-06-03",
+      "method_note": "Tracking of 14 EU markets; Nordic markets excluded"
+    },
+    {
+      "claim": "The steepest sales declines in 2024 occurred in Germany and Italy, attributed to revised subsidy schemes",
+      "evidence_excerpt": "The decline was steepest in Germany and Italy, where subsidy schemes were revised.",
+      "source_title": "European Heat Pump Market Report 2025",
+      "publisher": "European Heat Pump Association",
+      "source_url": "https://ehpa.example/market-report-2025",
+      "publication_date": "2025-05-12",
+      "method_note": "Geographic breakdown from EHPA's 21-country tracking"
+    }
+  ],
+  "conflicts": [
+    {
+      "measure": "Year-on-year change in heat pump sales for 2024",
+      "values": [
+        {
+          "value": "-21%",
+          "publisher": "European Heat Pump Association",
+          "publication_date": "2025-05-12",
+          "period": "2024 compared to 2023",
+          "method_note": "Coverage: 21 European countries"
+        },
+        {
+          "value": "-17%",
+          "publisher": "EnergyWatch",
+          "publication_date": "2025-06-03",
+          "period": "2024",
+          "method_note": "Coverage: 14 EU markets (Nordic markets excluded)"
+        }
+      ]
+    }
+  ],
+  "error": null
+}

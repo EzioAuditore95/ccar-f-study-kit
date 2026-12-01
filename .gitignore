@@ -1,0 +1,20 @@
+# Ambienti e cache
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Segreti e configurazione personale
+.env
+.env.*
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Guida ufficiale d'esame: non ridistribuita, si scarica dal sito Anthropic (vedi README)
+exam-guide.pdf
+
+# Serie audio: pubblicata come asset della GitHub Release, non nel repo
+audiolibri/audio/*.mp4
+audiolibri/offline/

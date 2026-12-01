@@ -1,0 +1,56 @@
+2026-10-20 17:49:41,253 Log salvato in: <repo>/dynamic_selection/logs/20261020_174941.log
+2026-10-20 17:49:41,254 
+2026-10-20 17:49:41,254 === API response (turn 1) ===
+2026-10-20 17:49:41,254 stop_reason=tool_use -> Claude wants to call a tool; OUR code must execute it and continue.
+2026-10-20 17:49:41,254   [tool_use] id=t name=select_pipeline input={'signals': ['s'], 'pipeline': 'skills_seniority', 'rationale': 'r'}
+2026-10-20 17:49:41,254 usage: input_tokens=1 output_tokens=1
+2026-10-20 17:49:41,255 
+2026-10-20 17:49:41,255 === API response (turn 1) ===
+2026-10-20 17:49:41,255 stop_reason=tool_use -> Claude wants to call a tool; OUR code must execute it and continue.
+2026-10-20 17:49:41,255   [tool_use] id=t name=record_skill_match input={'skills_found': ['Python', 'distributed systems', 'PostgreSQL', 'AWS'], 'skills_missing': []}
+2026-10-20 17:49:41,255 usage: input_tokens=1 output_tokens=1
+2026-10-20 17:49:41,255 
+2026-10-20 17:49:41,255 === API response (turn 1) ===
+2026-10-20 17:49:41,255 stop_reason=tool_use -> Claude wants to call a tool; OUR code must execute it and continue.
+2026-10-20 17:49:41,255   [tool_use] id=t name=record_seniority_fit input={'years_experience': 8, 'seniority_match': 'meets', 'rationale': 'r'}
+2026-10-20 17:49:41,255 usage: input_tokens=1 output_tokens=1
+2026-10-20 17:49:41,256 
+2026-10-20 17:49:41,256 === API response (turn 1) ===
+2026-10-20 17:49:41,256 stop_reason=tool_use -> Claude wants to call a tool; OUR code must execute it and continue.
+2026-10-20 17:49:41,256   [tool_use] id=t name=select_pipeline input={'signals': ['s'], 'pipeline': 'skills_triage', 'rationale': 'r'}
+2026-10-20 17:49:41,256 usage: input_tokens=1 output_tokens=1
+2026-10-20 17:49:41,256 
+2026-10-20 17:49:41,256 === API response (turn 1) ===
+2026-10-20 17:49:41,256 stop_reason=tool_use -> Claude wants to call a tool; OUR code must execute it and continue.
+2026-10-20 17:49:41,256   [tool_use] id=t name=record_skill_match input={'skills_found': ['Python'], 'skills_missing': []}
+2026-10-20 17:49:41,256 usage: input_tokens=1 output_tokens=1
+2026-10-20 17:49:41,256 
+2026-10-20 17:49:41,257 === API response (turn 1) ===
+2026-10-20 17:49:41,257 stop_reason=tool_use -> Claude wants to call a tool; OUR code must execute it and continue.
+2026-10-20 17:49:41,257   [tool_use] id=t name=select_pipeline input={'signals': ['s'], 'pipeline': 'skills_seniority', 'rationale': 'r'}
+2026-10-20 17:49:41,257 usage: input_tokens=1 output_tokens=1
+2026-10-20 17:49:41,257 
+2026-10-20 17:49:41,257 === API response (turn 1) ===
+2026-10-20 17:49:41,257 stop_reason=tool_use -> Claude wants to call a tool; OUR code must execute it and continue.
+2026-10-20 17:49:41,257   [tool_use] id=t name=record_skill_match input={'skills_found': ['Python', 'distributed systems', 'PostgreSQL', 'AWS'], 'skills_missing': []}
+2026-10-20 17:49:41,257 usage: input_tokens=1 output_tokens=1
+2026-10-20 17:49:41,257 
+2026-10-20 17:49:41,257 === API response (turn 1) ===
+2026-10-20 17:49:41,257 stop_reason=tool_use -> Claude wants to call a tool; OUR code must execute it and continue.
+2026-10-20 17:49:41,257   [tool_use] id=t name=record_seniority_fit input={'years_experience': 8, 'seniority_match': 'meets', 'rationale': 'r'}
+2026-10-20 17:49:41,257 usage: input_tokens=1 output_tokens=1
+2026-10-20 17:49:41,258 
+2026-10-20 17:49:41,258 === API response (turn 1) ===
+2026-10-20 17:49:41,258 stop_reason=tool_use -> Claude wants to call a tool; OUR code must execute it and continue.
+2026-10-20 17:49:41,258   [tool_use] id=t name=select_pipeline input={'signals': ['s'], 'pipeline': 'skills_seniority', 'rationale': 'r'}
+2026-10-20 17:49:41,258 usage: input_tokens=1 output_tokens=1
+2026-10-20 17:49:41,258 
+2026-10-20 17:49:41,258 === API response (turn 1) ===
+2026-10-20 17:49:41,258 stop_reason=tool_use -> Claude wants to call a tool; OUR code must execute it and continue.
+2026-10-20 17:49:41,258   [tool_use] id=t name=record_skill_match input={'skills_found': ['Python', 'distributed systems', 'PostgreSQL', 'AWS'], 'skills_missing': []}
+2026-10-20 17:49:41,258 usage: input_tokens=1 output_tokens=1
+2026-10-20 17:49:41,258 
+2026-10-20 17:49:41,258 === API response (turn 1) ===
+2026-10-20 17:49:41,258 stop_reason=tool_use -> Claude wants to call a tool; OUR code must execute it and continue.
+2026-10-20 17:49:41,259   [tool_use] id=t name=record_seniority_fit input={'years_experience': 8, 'seniority_match': 'meets', 'rationale': 'r'}
+2026-10-20 17:49:41,259 usage: input_tokens=1 output_tokens=1

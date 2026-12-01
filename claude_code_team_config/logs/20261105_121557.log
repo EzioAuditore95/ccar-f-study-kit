@@ -1,0 +1,12 @@
+2026-11-05 12:15:57,405 Log salvato in: <repo>/claude_code_team_config/logs/20261105_121557.log
+2026-11-05 12:15:57,406 
+### 6. Chi riceve command, skill e CLAUDE.md (CONCETTI 1, 4, 6)
+2026-11-05 12:15:57,417 Using bundled Claude Code CLI: /opt/anaconda3/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+2026-11-05 12:15:59,480 collega (nessuna config personale)   command=['analyze-deps', 'review', 'scaffold-migration'] skill=['analyze-deps', 'scaffold-migration']
+2026-11-05 12:15:59,481                                      memoria all'avvio=[('Project', '<repo>/CLAUDE.md'), ('Project', 'CLAUDE.md'), ('Project', '.claude/rules/security.md')]
+2026-11-05 12:15:59,482 Using bundled Claude Code CLI: /opt/anaconda3/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+2026-11-05 12:16:01,445 io (skill e CLAUDE.md personali)     command=['analyze-deps', 'review', 'review-strict', 'scaffold-migration', 'standup'] skill=['analyze-deps', 'review-strict', 'scaffold-migration']
+2026-11-05 12:16:01,445                                      memoria all'avvio=[('User', '/var/folders/y9/plqnb5bn5c9cvmrqyjb3jxr00000gn/T/tmp4ld5vpek/me/CLAUDE.md'), ('Project', '<repo>/CLAUDE.md'), ('Project', 'CLAUDE.md'), ('Project', '.claude/rules/security.md')]
+2026-11-05 12:16:01,446 Using bundled Claude Code CLI: /opt/anaconda3/lib/python3.12/site-packages/claude_agent_sdk/_bundled/claude
+2026-11-05 12:16:03,463 collega, file in packages/payments   tool=[], marker visti=[]
+2026-11-05 12:16:03,463                                      memoria secondo get_context_usage=[('Project', '<repo>/CLAUDE.md'), ('Project', 'CLAUDE.md'), ('Project', '.claude/rules/security.md')]

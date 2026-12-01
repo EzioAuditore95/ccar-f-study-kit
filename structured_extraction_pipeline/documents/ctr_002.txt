@@ -1,0 +1,10 @@
+SERVICE AGREEMENT
+
+This agreement between CloudNest Hosting Ltd (provider, VAT IE9876543X)
+and Ferramenta Colombo S.r.l. (customer) is signed on 2026-01-15.
+
+1. Services. Managed hosting of the customer's e-commerce site.
+2. Fees. EUR 250.00 per month, invoiced monthly.
+3. Term and renewal. The initial term is twelve months. The agreement
+   renews automatically on 2027-01-15 for a further twelve months unless
+   either party gives 60 days' written notice.

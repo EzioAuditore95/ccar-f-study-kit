@@ -1,0 +1,10 @@
+NOTA DI CREDITO N. NC-19/2026
+Emessa da: Ferramenta Colombo S.r.l. — P.IVA IT01234567890
+Data: 2026-09-20
+A storno parziale della fattura n. 2026/0412 del 14/09/2026.
+
+| Descrizione                          | Q.tà | Prezzo unit. | Importo |
+|--------------------------------------|------|--------------|---------|
+| Reso trapano a percussione difettoso |   1  |    89.00     |  89.00  |
+
+Totale nota di credito: EUR 89.00

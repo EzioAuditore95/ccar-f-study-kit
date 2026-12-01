@@ -1,0 +1,26 @@
+{
+  "subtopic": "share of building heating",
+  "status": "ok",
+  "findings": [
+    {
+      "claim": "Heat pumps met around 10% of building heating needs in Europe as of 2023",
+      "evidence_excerpt": "Heat pumps currently meet around 10% of building heating needs in Europe.",
+      "source_title": "The Future of Heat Pumps",
+      "publisher": "International Energy Agency",
+      "source_url": "https://iea.example/heat-pumps-outlook-2023",
+      "publication_date": "2023-11-20",
+      "method_note": "Current status assessment as of publication"
+    },
+    {
+      "claim": "Heat pumps met about 13% of building heating needs in Europe as of March 2026",
+      "evidence_excerpt": "Heat pumps now meet about 13% of building heating needs in Europe, up from 10% three years earlier.",
+      "source_title": "Heat Pumps Tracking Update",
+      "publisher": "International Energy Agency",
+      "source_url": "https://iea.example/heat-pumps-update-2026",
+      "publication_date": "2026-03-15",
+      "method_note": "Tracking update showing progression from 2023 baseline"
+    }
+  ],
+  "conflicts": [],
+  "error": null
+}

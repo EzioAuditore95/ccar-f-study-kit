@@ -1,0 +1,268 @@
+[
+ {
+  "num": "00",
+  "file": "00-introduzione.mp4",
+  "title": "Come usare questa serie",
+  "seconds": 106.8,
+  "bytes": 663571
+ },
+ {
+  "num": "01",
+  "file": "01-briefing-esame.mp4",
+  "title": "Briefing d'esame",
+  "seconds": 275.0,
+  "bytes": 1703709
+ },
+ {
+  "num": "02",
+  "file": "02-anatomia-distrattori.mp4",
+  "title": "Anatomia di un distrattore",
+  "seconds": 564.7,
+  "bytes": 3494732
+ },
+ {
+  "num": "03",
+  "file": "03-c01-ciclo-agentico.mp4",
+  "title": "Concetto 1. Il ciclo agentico e stop_reason",
+  "seconds": 398.5,
+  "bytes": 2467963
+ },
+ {
+  "num": "04",
+  "file": "04-c02-tool.mp4",
+  "title": "Concetto 2. Tool: built-in, custom, MCP",
+  "seconds": 308.8,
+  "bytes": 1912439
+ },
+ {
+  "num": "05",
+  "file": "05-c03-output-strutturato.mp4",
+  "title": "Concetto 3. Output strutturato",
+  "seconds": 269.4,
+  "bytes": 1669386
+ },
+ {
+  "num": "06",
+  "file": "06-c04-chi-decide.mp4",
+  "title": "Concetto 4. Chi decide: routing o model-driven",
+  "seconds": 236.6,
+  "bytes": 1464147
+ },
+ {
+  "num": "07",
+  "file": "07-c05-coordinator-subagent.mp4",
+  "title": "Concetto 5. Il pattern coordinator e subagenti",
+  "seconds": 302.0,
+  "bytes": 1872299
+ },
+ {
+  "num": "08",
+  "file": "08-c06-decompose-route-aggregate.mp4",
+  "title": "Concetto 6. Decomporre, instradare, aggregare",
+  "seconds": 436.0,
+  "bytes": 2699132
+ },
+ {
+  "num": "09",
+  "file": "09-c07-sicurezza-permessi.mp4",
+  "title": "Concetto 7. Sicurezza e permessi",
+  "seconds": 263.6,
+  "bytes": 1634236
+ },
+ {
+  "num": "10",
+  "file": "10-c08-affidabilita-modello.mp4",
+  "title": "Concetto 8. Affidabilità del modello",
+  "seconds": 247.8,
+  "bytes": 1539263
+ },
+ {
+  "num": "11",
+  "file": "11-c09-sdk-vs-api-raw.mp4",
+  "title": "Concetto 9. Agent SDK e API grezza: gli assi ricorrenti",
+  "seconds": 234.8,
+  "bytes": 1454935
+ },
+ {
+  "num": "12",
+  "file": "12-c10-python-asyncio.mp4",
+  "title": "Concetto 10. Elementi tecnici di Python e asyncio",
+  "seconds": 196.2,
+  "bytes": 1213788
+ },
+ {
+  "num": "13",
+  "file": "13-c11-configurare-claude-code.mp4",
+  "title": "Concetto 11. Configurare Claude Code: chi riceve cosa, e quando",
+  "seconds": 424.0,
+  "bytes": 2625063
+ },
+ {
+  "num": "14",
+  "file": "14-c12-garanzie-modello-tool.mp4",
+  "title": "Concetto 12. Garanzie fra il modello e i tool",
+  "seconds": 287.2,
+  "bytes": 1778592
+ },
+ {
+  "num": "15",
+  "file": "15-c13-estrazione-a-strati.mp4",
+  "title": "Concetto 13. Estrazione affidabile, a strati",
+  "seconds": 304.8,
+  "bytes": 1888914
+ },
+ {
+  "num": "16",
+  "file": "16-c14-informazione-nei-passaggi.mp4",
+  "title": "Concetto 14. Nei sistemi multi-agente l'informazione si perde nei passaggi",
+  "seconds": 321.7,
+  "bytes": 1993030
+ },
+ {
+  "num": "17",
+  "file": "17-scenari-ufficiali.mp4",
+  "title": "I sei scenari ufficiali",
+  "seconds": 407.5,
+  "bytes": 2523483
+ },
+ {
+  "num": "18",
+  "file": "18-quiz-stop-reason.mp4",
+  "title": "Quiz: stop_reason",
+  "seconds": 606.4,
+  "bytes": 3755732
+ },
+ {
+  "num": "19",
+  "file": "19-quiz-hello-world.mp4",
+  "title": "Quiz: hello-world",
+  "seconds": 578.0,
+  "bytes": 3575077
+ },
+ {
+  "num": "20",
+  "file": "20-quiz-decision-making.mp4",
+  "title": "Quiz: decision_making",
+  "seconds": 587.5,
+  "bytes": 3635592
+ },
+ {
+  "num": "21",
+  "file": "21-quiz-coordinator-agent-basic.mp4",
+  "title": "Quiz: coordinator_agent_basic",
+  "seconds": 731.2,
+  "bytes": 4525181
+ },
+ {
+  "num": "22",
+  "file": "22-quiz-multi-agent-orchestration-parallel.mp4",
+  "title": "Quiz: multi_agent_orchestration_parallel",
+  "seconds": 608.9,
+  "bytes": 3766507
+ },
+ {
+  "num": "23",
+  "file": "23-quiz-narrow-task-decomposition.mp4",
+  "title": "Quiz: narrow_task_decomposition",
+  "seconds": 1153.5,
+  "bytes": 7134768
+ },
+ {
+  "num": "24",
+  "file": "24-quiz-claude-code-team-config-1.mp4",
+  "title": "Quiz: claude_code_team_config (1 di 3)",
+  "seconds": 1094.5,
+  "bytes": 6767550
+ },
+ {
+  "num": "25",
+  "file": "25-quiz-claude-code-team-config-2.mp4",
+  "title": "Quiz: claude_code_team_config (2 di 3)",
+  "seconds": 1104.1,
+  "bytes": 6831983
+ },
+ {
+  "num": "26",
+  "file": "26-quiz-claude-code-team-config-3.mp4",
+  "title": "Quiz: claude_code_team_config (3 di 3)",
+  "seconds": 929.5,
+  "bytes": 5748448
+ },
+ {
+  "num": "27",
+  "file": "27-quiz-ci-code-review-1.mp4",
+  "title": "Quiz: ci_code_review (1 di 2)",
+  "seconds": 883.7,
+  "bytes": 5465190
+ },
+ {
+  "num": "28",
+  "file": "28-quiz-ci-code-review-2.mp4",
+  "title": "Quiz: ci_code_review (2 di 2)",
+  "seconds": 975.0,
+  "bytes": 6028609
+ },
+ {
+  "num": "29",
+  "file": "29-quiz-support-agent-escalation-1.mp4",
+  "title": "Quiz: support_agent_escalation (1 di 2)",
+  "seconds": 1107.1,
+  "bytes": 6844182
+ },
+ {
+  "num": "30",
+  "file": "30-quiz-support-agent-escalation-2.mp4",
+  "title": "Quiz: support_agent_escalation (2 di 2)",
+  "seconds": 1042.7,
+  "bytes": 6452339
+ },
+ {
+  "num": "31",
+  "file": "31-quiz-structured-extraction-pipeline-1.mp4",
+  "title": "Quiz: structured_extraction_pipeline (1 di 2)",
+  "seconds": 887.1,
+  "bytes": 5489744
+ },
+ {
+  "num": "32",
+  "file": "32-quiz-structured-extraction-pipeline-2.mp4",
+  "title": "Quiz: structured_extraction_pipeline (2 di 2)",
+  "seconds": 1050.7,
+  "bytes": 6506371
+ },
+ {
+  "num": "33",
+  "file": "33-quiz-research-pipeline-provenance-1.mp4",
+  "title": "Quiz: research_pipeline_provenance (1 di 3)",
+  "seconds": 738.0,
+  "bytes": 4565116
+ },
+ {
+  "num": "34",
+  "file": "34-quiz-research-pipeline-provenance-2.mp4",
+  "title": "Quiz: research_pipeline_provenance (2 di 3)",
+  "seconds": 871.1,
+  "bytes": 5390057
+ },
+ {
+  "num": "35",
+  "file": "35-quiz-research-pipeline-provenance-3.mp4",
+  "title": "Quiz: research_pipeline_provenance (3 di 3)",
+  "seconds": 859.9,
+  "bytes": 5319682
+ },
+ {
+  "num": "36",
+  "file": "36-quiz-dynamic-selection.mp4",
+  "title": "Quiz: dynamic_selection",
+  "seconds": 689.1,
+  "bytes": 4265250
+ },
+ {
+  "num": "37",
+  "file": "37-ripasso-distrattori.mp4",
+  "title": "Ripasso flash: dai un nome al distrattore",
+  "seconds": 462.0,
+  "bytes": 2845284
+ }
+]

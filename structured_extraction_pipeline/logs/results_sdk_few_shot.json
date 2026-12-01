@@ -1,0 +1,307 @@
+[
+  {
+    "doc_id": "cn_001",
+    "attempts": 1,
+    "errors": [],
+    "extraction": {
+      "document_type": "other",
+      "document_type_detail": "credit note",
+      "issuer": "Ferramenta Colombo S.r.l.",
+      "document_date": "2026-09-20",
+      "vat_number": "IT01234567890",
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "Reso trapano a percussione difettoso",
+          "quantity": 1,
+          "unit_price": "89.00",
+          "amount": "89.00"
+        }
+      ],
+      "stated_total": "89.00",
+      "calculated_total": "89.00",
+      "conflict_detected": false,
+      "renewal_date": null,
+      "field_confidence": {
+        "document_type": 0.95,
+        "document_date": 1,
+        "vat_number": 1,
+        "stated_total": 1,
+        "renewal_date": 1
+      }
+    },
+    "valid": true
+  },
+  {
+    "doc_id": "ctr_001",
+    "attempts": 1,
+    "errors": [],
+    "extraction": {
+      "document_type": "contract",
+      "document_type_detail": "contratto di consulenza",
+      "issuer": "Dott.ssa Elena Ferri",
+      "document_date": "2026-09-01",
+      "vat_number": "IT44455566677",
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "Consulenza - revisione processi di fatturazione",
+          "quantity": 6,
+          "unit_price": "1000.00",
+          "amount": "6000.00"
+        }
+      ],
+      "stated_total": "6000.00",
+      "calculated_total": "6000.00",
+      "conflict_detected": false,
+      "renewal_date": null,
+      "field_confidence": {
+        "document_type": 1,
+        "document_date": 1,
+        "vat_number": 0.98,
+        "stated_total": 1,
+        "renewal_date": 1
+      }
+    },
+    "valid": true
+  },
+  {
+    "doc_id": "ctr_002",
+    "attempts": 1,
+    "errors": [],
+    "extraction": {
+      "document_type": "contract",
+      "document_type_detail": null,
+      "issuer": "provider",
+      "document_date": "2026-01-15",
+      "vat_number": "IE9876543X",
+      "currency": "EUR",
+      "line_items": [],
+      "stated_total": null,
+      "calculated_total": null,
+      "conflict_detected": false,
+      "renewal_date": "2027-01-15",
+      "field_confidence": {
+        "document_type": 0.99,
+        "document_date": 0.99,
+        "vat_number": 0.99,
+        "stated_total": 0.99,
+        "renewal_date": 0.98
+      }
+    },
+    "valid": true
+  },
+  {
+    "doc_id": "inv_001",
+    "attempts": 1,
+    "errors": [],
+    "extraction": {
+      "document_type": "invoice",
+      "document_type_detail": null,
+      "issuer": "Ferramenta Colombo S.r.l.",
+      "document_date": "2026-09-14",
+      "vat_number": "IT01234567890",
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "Viti inox 4x40 (conf.)",
+          "quantity": 10,
+          "unit_price": "3.50",
+          "amount": "35.00"
+        },
+        {
+          "description": "Tasselli 8mm (conf.)",
+          "quantity": 5,
+          "unit_price": "4.20",
+          "amount": "21.00"
+        },
+        {
+          "description": "Trapano a percussione",
+          "quantity": 1,
+          "unit_price": "89.00",
+          "amount": "89.00"
+        }
+      ],
+      "stated_total": "145.00",
+      "calculated_total": "145.00",
+      "conflict_detected": false,
+      "renewal_date": null,
+      "field_confidence": {
+        "document_type": 1,
+        "document_date": 1,
+        "vat_number": 1,
+        "stated_total": 1,
+        "renewal_date": 1
+      }
+    },
+    "valid": true
+  },
+  {
+    "doc_id": "inv_002",
+    "attempts": 1,
+    "errors": [],
+    "extraction": {
+      "document_type": "invoice",
+      "document_type_detail": null,
+      "issuer": "Verde Vivo di Sara Galli",
+      "document_date": "2026-03-12",
+      "vat_number": "IT09876543210",
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "Potatura straordinaria",
+          "quantity": 2,
+          "unit_price": "120.00",
+          "amount": "240.00"
+        },
+        {
+          "description": "Concimazione del prato",
+          "quantity": 1,
+          "unit_price": "60.00",
+          "amount": "60.00"
+        }
+      ],
+      "stated_total": "300.00",
+      "calculated_total": "300.00",
+      "conflict_detected": false,
+      "renewal_date": null,
+      "field_confidence": {
+        "document_type": 1,
+        "document_date": 1,
+        "vat_number": 1,
+        "stated_total": 1,
+        "renewal_date": 1
+      }
+    },
+    "valid": true
+  },
+  {
+    "doc_id": "inv_003",
+    "attempts": 1,
+    "errors": [],
+    "extraction": {
+      "document_type": "invoice",
+      "document_type_detail": null,
+      "issuer": "Tipografia Moretti S.n.c.",
+      "document_date": "2026-08-30",
+      "vat_number": "IT05556667778",
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "Business cards",
+          "quantity": 2,
+          "unit_price": "45.00",
+          "amount": "90.00"
+        },
+        {
+          "description": "Letterhead paper",
+          "quantity": 1,
+          "unit_price": "70.00",
+          "amount": "70.00"
+        },
+        {
+          "description": "Envelopes",
+          "quantity": 1,
+          "unit_price": "38.00",
+          "amount": "38.00"
+        }
+      ],
+      "stated_total": "208.00",
+      "calculated_total": "198.00",
+      "conflict_detected": true,
+      "renewal_date": null,
+      "field_confidence": {
+        "document_type": 1,
+        "document_date": 1,
+        "vat_number": 1,
+        "stated_total": 1,
+        "renewal_date": 1
+      }
+    },
+    "valid": true
+  },
+  {
+    "doc_id": "inv_004",
+    "attempts": 1,
+    "errors": [],
+    "extraction": {
+      "document_type": "invoice",
+      "document_type_detail": null,
+      "issuer": "Lavanderia Bianco Neve",
+      "document_date": "2026-09-02",
+      "vat_number": null,
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "Lavaggio tende salone",
+          "quantity": 1,
+          "unit_price": "64.00",
+          "amount": "64.00"
+        },
+        {
+          "description": "Lavaggio tappeto persiano",
+          "quantity": 1,
+          "unit_price": "96.00",
+          "amount": "96.00"
+        }
+      ],
+      "stated_total": "160.00",
+      "calculated_total": "160.00",
+      "conflict_detected": false,
+      "renewal_date": null,
+      "field_confidence": {
+        "document_type": 0.95,
+        "document_date": 0.95,
+        "vat_number": 1,
+        "stated_total": 0.95,
+        "renewal_date": 1
+      }
+    },
+    "valid": true
+  },
+  {
+    "doc_id": "rcpt_001",
+    "attempts": 1,
+    "errors": [],
+    "extraction": {
+      "document_type": "receipt",
+      "document_type_detail": null,
+      "issuer": "BAR PASTICCERIA ROMA",
+      "document_date": "2026-09-21",
+      "vat_number": "IT11122233344",
+      "currency": "EUR",
+      "line_items": [
+        {
+          "description": "CAPPUCCINO",
+          "quantity": 2,
+          "unit_price": "1.60",
+          "amount": "3.20"
+        },
+        {
+          "description": "CORNETTO",
+          "quantity": 1,
+          "unit_price": "1.30",
+          "amount": "1.30"
+        },
+        {
+          "description": "SPREMUTA",
+          "quantity": 1,
+          "unit_price": "3.50",
+          "amount": "3.50"
+        }
+      ],
+      "stated_total": "8.00",
+      "calculated_total": "8.00",
+      "conflict_detected": false,
+      "renewal_date": null,
+      "field_confidence": {
+        "document_type": 1,
+        "document_date": 1,
+        "vat_number": 1,
+        "stated_total": 1,
+        "renewal_date": 1
+      }
+    },
+    "valid": true
+  }
+]

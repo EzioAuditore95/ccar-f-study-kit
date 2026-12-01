@@ -1,0 +1,12 @@
+FATTURA N. 2026/0412
+Emessa da: Ferramenta Colombo S.r.l. — P.IVA IT01234567890
+Data: 2026-09-14
+Cliente: Studio Rinaldi
+
+| Descrizione              | Q.tà | Prezzo unit. | Importo |
+|--------------------------|------|--------------|---------|
+| Viti inox 4x40 (conf.)   |  10  |     3.50     |  35.00  |
+| Tasselli 8mm (conf.)     |   5  |     4.20     |  21.00  |
+| Trapano a percussione    |   1  |    89.00     |  89.00  |
+
+Totale imponibile: EUR 145.00

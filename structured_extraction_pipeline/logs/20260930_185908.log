@@ -1,0 +1,20 @@
+2026-09-30 18:59:08,723 Log salvato in: <repo>/structured_extraction_pipeline/logs/20260930_185908.log
+2026-09-30 18:59:08,724 SLA di 30 ore con batch fino a 24 ore: inviare almeno ogni 4 ore
+2026-09-30 18:59:08,725 
+### Primo invio
+2026-09-30 18:59:08,725 batch msgbatch_sim_1 inviato con 8 richieste
+2026-09-30 18:59:08,725   stato=in_progress (in corso=8, riuscite=0, errori=0)
+2026-09-30 18:59:08,725   stato=in_progress (in corso=8, riuscite=0, errori=0)
+2026-09-30 18:59:08,725   stato=ended (in corso=0, riuscite=7, errori=1)
+2026-09-30 18:59:08,725 valide: ['cn_001', 'ctr_001', 'ctr_002', 'inv_001', 'inv_003', 'inv_004']
+2026-09-30 18:59:08,725 fallita: inv_002 -> errored: prompt is too long: 250000 tokens > 200000 maximum (modifica: chunk)
+2026-09-30 18:59:08,726 fallita: rcpt_001 -> validation: ["document_date: Value error, document_date must be YYYY-MM-DD, got '21/09/2026'"] (modifica: retry_prompt)
+2026-09-30 18:59:08,726 
+### Nuovo invio dei soli documenti falliti
+2026-09-30 18:59:08,726 richieste: ['inv_002__chunk1', 'inv_002__chunk2', 'rcpt_001']
+2026-09-30 18:59:08,726 batch msgbatch_sim_2 inviato con 3 richieste
+2026-09-30 18:59:08,726   stato=in_progress (in corso=3, riuscite=0, errori=0)
+2026-09-30 18:59:08,726   stato=in_progress (in corso=3, riuscite=0, errori=0)
+2026-09-30 18:59:08,726   stato=ended (in corso=0, riuscite=3, errori=0)
+2026-09-30 18:59:08,726 recuperate: ['inv_002__chunk1', 'inv_002__chunk2', 'rcpt_001']
+2026-09-30 18:59:08,726 ancora fallite: nessuna

@@ -1,0 +1,10 @@
+{
+  "inv_001": {"document_type": "invoice", "document_date": "2026-09-14", "vat_number": "IT01234567890", "stated_total": "145.00", "renewal_date": null, "conflict_detected": false},
+  "inv_002": {"document_type": "invoice", "document_date": "2026-03-12", "vat_number": "IT09876543210", "stated_total": "300.00", "renewal_date": null, "conflict_detected": false},
+  "inv_003": {"document_type": "invoice", "document_date": "2026-08-30", "vat_number": "IT05556667778", "stated_total": "208.00", "renewal_date": null, "conflict_detected": true},
+  "inv_004": {"document_type": "invoice", "document_date": "2026-09-02", "vat_number": null, "stated_total": "160.00", "renewal_date": null, "conflict_detected": false},
+  "rcpt_001": {"document_type": "receipt", "document_date": "2026-09-21", "vat_number": "IT11122233344", "stated_total": "8.00", "renewal_date": null, "conflict_detected": false},
+  "ctr_001": {"document_type": "contract", "document_date": "2026-09-01", "vat_number": "IT44455566677", "stated_total": "6000.00", "renewal_date": null, "conflict_detected": false},
+  "ctr_002": {"document_type": "contract", "document_date": "2026-01-15", "vat_number": "IE9876543X", "stated_total": null, "renewal_date": "2027-01-15", "conflict_detected": false},
+  "cn_001": {"document_type": "other", "document_date": "2026-09-20", "vat_number": "IT01234567890", "stated_total": "89.00", "renewal_date": null, "conflict_detected": false}
+}

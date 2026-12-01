@@ -1,0 +1,173 @@
+2026-10-20 17:47:04,959 Log salvato in: <repo>/dynamic_selection/logs/20261020_174704.log
+2026-10-20 17:47:04,978 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-10-20 17:47:17,096 
+2026-10-20 17:47:17,097 === AssistantMessage ===
+2026-10-20 17:47:17,097   [thinking] ''
+2026-10-20 17:47:20,586 
+2026-10-20 17:47:20,586 === AssistantMessage ===
+2026-10-20 17:47:20,586   [text] 'Reading the resume now to identify observable signals...\n\n**Observable signals:**\n\n1. **Experience & Seniority**: 8 years total backend experience (exceeds 5-year minimum); clear progression: Software Engineer (2017-2021) → Senior Software Engineer (2021-present at Northwind). Currently in role 5+ years.\n\n2. **Required Skills — all explicitly present**:\n   - **Python**: Mentioned in both roles (Vela Systems, Northwind Logistics)\n   - **PostgreSQL**: Explicitly stated in both roles\n   - **Distributed systems**: "Designed and led migration to distributed, event-driven architecture" at Northwind\n   - **AWS**: "Migration...on AWS" clearly documented\n\n3. **Career Profile**: \n   - Linear progression: one employer transition (Vela → Northwind), no gaps\n   - Dates coherent and plausible (2017–2021 = 4 years; 2021–present = 5+ years)\n   - No anomalies; mentorship experience signals senior-level contribution\n   - Single, straightforward transition with no red flags (frequent changes, unexplained gaps, etc.)\n\n---\n\n**Pipeline Selection: `skills_seniority`**\n\nThis resume is **linear and low-risk**. All required skills are directly documented, seniority progression is clear and verifiable, and there are no career anomalies. A full red-flag audit would be wasteful — the risk surface is minimal. The `skills_seniority` pipeline (2 parallel checks: skills + experience, no red-flag phase) is both safe and cheapest here.'
+2026-10-20 17:47:21,872 
+2026-10-20 17:47:21,872 === AssistantMessage ===
+2026-10-20 17:47:21,872   [tool_use] id=toolu_01PYmWxQZVCxN8ADm6UBGUU1 name=StructuredOutput input={'signals': ['8 years experience with clear progression (SWE → Senior SWE), exceeding 5-year minimum', 'All four required skills explicitly mentioned: Python, PostgreSQL, distributed systems (event-driven architecture), AWS', 'Linear career history (one transition Vela→Northwind, 2017–present), no gaps or date anomalies'], 'pipeline': 'skills_seniority', 'rationale': 'Questo profilo è lineare e verificabile: una sola transizione, progressione chiara, date coerenti, nessun buco. Il rischio è praticamente assente—cercare red flag sarebbe spreco.'}
+2026-10-20 17:47:21,883 >> harness-appended UserMessage (tool results):
+2026-10-20 17:47:21,883   [tool_result] tool_use_id=toolu_01PYmWxQZVCxN8ADm6UBGUU1 content=Structured output provided successfully
+2026-10-20 17:47:21,892 
+2026-10-20 17:47:21,892 === ResultMessage (session summary) ===
+2026-10-20 17:47:21,892 stop_reason=tool_use
+2026-10-20 17:47:21,892 num_turns=2 cost_usd=0.0454
+2026-10-20 17:47:21,892 result: {"signals":["8 years experience with clear progression (SWE → Senior SWE), exceeding 5-year minimum","All four required skills explicitly mentioned: Python, PostgreSQL, distributed systems (event-driven architecture), AWS","Linear career history (one transition Vela→Northwind, 2017–present), no gaps or date anomalies"],"pipeline":"skills_seniority","rationale":"Questo profilo è lineare e verificabile: una sola transizione, progressione chiara, date coerenti, nessun buco. Il rischio è praticamente assente—cercare red flag sarebbe spreco."}
+2026-10-20 17:47:22,187 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-10-20 17:47:22,188 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-10-20 17:47:27,950 
+2026-10-20 17:47:27,951 === AssistantMessage ===
+2026-10-20 17:47:27,951   [thinking] ''
+2026-10-20 17:47:28,366 
+2026-10-20 17:47:28,366 === AssistantMessage ===
+2026-10-20 17:47:28,366   [tool_use] id=toolu_01GWhUZ5NxUq5RuRXTqbQsRc name=StructuredOutput input={'skills_found': ['Python', 'distributed systems', 'PostgreSQL', 'AWS'], 'skills_missing': []}
+2026-10-20 17:47:28,373 >> harness-appended UserMessage (tool results):
+2026-10-20 17:47:28,373   [tool_result] tool_use_id=toolu_01GWhUZ5NxUq5RuRXTqbQsRc content=Structured output provided successfully
+2026-10-20 17:47:28,381 
+2026-10-20 17:47:28,381 === ResultMessage (session summary) ===
+2026-10-20 17:47:28,381 stop_reason=tool_use
+2026-10-20 17:47:28,381 num_turns=2 cost_usd=0.0392
+2026-10-20 17:47:28,381 result: {"skills_found":["Python","distributed systems","PostgreSQL","AWS"],"skills_missing":[]}
+2026-10-20 17:47:39,721 
+2026-10-20 17:47:39,721 === AssistantMessage ===
+2026-10-20 17:47:39,721   [thinking] ''
+2026-10-20 17:47:40,006 
+2026-10-20 17:47:40,006 === AssistantMessage ===
+2026-10-20 17:47:40,006   [text] "I'll analyze this resume against the Senior Backend Engineer role expectations."
+2026-10-20 17:47:40,921 
+2026-10-20 17:47:40,921 === AssistantMessage ===
+2026-10-20 17:47:40,921   [tool_use] id=toolu_0139j9Mq8W6CDt626412SMdF name=StructuredOutput input={'years_experience': 8, 'seniority_match': 'exceeds', 'rationale': '8 years total (5 at current level) with demonstrated architectural ownership (designed event-driven migration), system leadership (led order-processing platform redesign), and mentorship—clear senior-level scope beyond mid-level work.'}
+2026-10-20 17:47:40,928 >> harness-appended UserMessage (tool results):
+2026-10-20 17:47:40,928   [tool_result] tool_use_id=toolu_0139j9Mq8W6CDt626412SMdF content=Structured output provided successfully
+2026-10-20 17:47:40,936 
+2026-10-20 17:47:40,936 === ResultMessage (session summary) ===
+2026-10-20 17:47:40,936 stop_reason=tool_use
+2026-10-20 17:47:40,936 num_turns=2 cost_usd=0.0456
+2026-10-20 17:47:40,936 result: {"years_experience":8,"seniority_match":"exceeds","rationale":"8 years total (5 at current level) with demonstrated architectural ownership (designed event-driven migration), system leadership (led order-processing platform redesign), and mentorship—clear senior-level scope beyond mid-level work."}
+2026-10-20 17:47:41,232 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-10-20 17:47:55,186 
+2026-10-20 17:47:55,187 === AssistantMessage ===
+2026-10-20 17:47:55,187   [thinking] ''
+2026-10-20 17:47:57,450 
+2026-10-20 17:47:57,450 === AssistantMessage ===
+2026-10-20 17:47:57,451   [text] "Looking at this resume against the Senior Backend Engineer requirements (Python, distributed systems, PostgreSQL, AWS; 5+ years):\n\n## Observable signals:\n\n1. **Missing 3 out of 4 core technical skills explicitly:**\n   - No distributed systems experience (monolithic architecture only)\n   - PostgreSQL gap (has MySQL instead)\n   - No AWS (self-hosted on-premise, no cloud infrastructure)\n\n2. **One skill present:**\n   - Python: 6 years Django experience ✓\n\n3. **Clean profile (no red flags):**\n   - Single employer 6 years (linear trajectory)\n   - No gaps, no job hopping\n   - Dates cohere, experience verifiable\n   - Seniority baseline met (5+ years)\n\n## Decision:\n\nThe skills gap is **nett and explicit**—75% of required technical stack is missing, not ambiguous or indirect. The profile is clean, so there's zero need to investigate risk signals. A single triage pass on skills will suffice to confirm the outcome."
+2026-10-20 17:47:58,999 
+2026-10-20 17:47:59,000 === AssistantMessage ===
+2026-10-20 17:47:59,000   [tool_use] id=toolu_01UeU7hchwMQa7dpaaDoJ1PE name=StructuredOutput input={'pipeline': 'skills_triage', 'signals': ['Missing distributed systems experience (monolithic architecture only)', 'PostgreSQL gap—has MySQL instead', 'No AWS experience (on-premise self-hosted only)'], 'rationale': 'Tre su quattro skill tecniche richieste sono assenti e dichiarate esplicitamente nel curriculum: una verifica rapida delle skill confermerà lo scarto. Profilo pulito (nessun red flag), quindi nessun motivo di analizzare il rischio prima. Skills_triage è sufficiente."'}
+2026-10-20 17:47:59,008 >> harness-appended UserMessage (tool results):
+2026-10-20 17:47:59,008   [tool_result] tool_use_id=toolu_01UeU7hchwMQa7dpaaDoJ1PE content=Structured output provided successfully
+2026-10-20 17:47:59,018 
+2026-10-20 17:47:59,018 === ResultMessage (session summary) ===
+2026-10-20 17:47:59,018 stop_reason=tool_use
+2026-10-20 17:47:59,018 num_turns=2 cost_usd=0.0248
+2026-10-20 17:47:59,018 result: {"pipeline":"skills_triage","signals":["Missing distributed systems experience (monolithic architecture only)","PostgreSQL gap—has MySQL instead","No AWS experience (on-premise self-hosted only)"],"rationale":"Tre su quattro skill tecniche richieste sono assenti e dichiarate esplicitamente nel curriculum: una verifica rapida delle skill confermerà lo scarto. Profilo pulito (nessun red flag), quindi nessun motivo di analizzare il rischio prima. Skills_triage è sufficiente.\""}
+2026-10-20 17:47:59,348 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-10-20 17:48:03,584 
+2026-10-20 17:48:03,585 === AssistantMessage ===
+2026-10-20 17:48:03,585   [thinking] ''
+2026-10-20 17:48:03,800 
+2026-10-20 17:48:03,800 === AssistantMessage ===
+2026-10-20 17:48:03,800   [text] "I'll analyze this resume against the required skills."
+2026-10-20 17:48:04,044 
+2026-10-20 17:48:04,044 === AssistantMessage ===
+2026-10-20 17:48:04,044   [tool_use] id=toolu_01RK6VvY9ET8yeAivkVmmc9J name=StructuredOutput input={'skills_found': ['Python'], 'skills_missing': ['distributed systems', 'PostgreSQL', 'AWS']}
+2026-10-20 17:48:04,053 >> harness-appended UserMessage (tool results):
+2026-10-20 17:48:04,053   [tool_result] tool_use_id=toolu_01RK6VvY9ET8yeAivkVmmc9J content=Structured output provided successfully
+2026-10-20 17:48:04,062 
+2026-10-20 17:48:04,062 === ResultMessage (session summary) ===
+2026-10-20 17:48:04,062 stop_reason=tool_use
+2026-10-20 17:48:04,062 num_turns=2 cost_usd=0.0194
+2026-10-20 17:48:04,062 result: {"skills_found":["Python"],"skills_missing":["distributed systems","PostgreSQL","AWS"]}
+2026-10-20 17:48:04,599 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-10-20 17:48:18,937 
+2026-10-20 17:48:18,938 === AssistantMessage ===
+2026-10-20 17:48:18,938   [thinking] ''
+2026-10-20 17:48:21,007 
+2026-10-20 17:48:21,007 === AssistantMessage ===
+2026-10-20 17:48:21,007   [text] 'Reading the resume once to spot observable signals:\n\n**Skills coverage:**\n- Python ✓ (explicit)\n- Distributed systems ✓ (explicit: "sole architect of the company\'s move to a distributed microservices setup")\n- PostgreSQL ✓ (explicit: "owns the PostgreSQL data layer end to end")\n- AWS ✓ (explicit: microservices setup on AWS)\n\n**Seniority signals:**\n- 8 years tenure at single company (2016–present)\n- Clear scope progression: "sole architect" of major infrastructure shift → "owns...end to end" → "leads 3-person on-call rotation" → "mentored 2 junior engineers for 2 years"\n- Coherent dates, no gaps, no transitions\n- Title unchanged but scope demonstrably grew (explains the unusual signal; not a red flag when coupled with visible promotions in responsibility)\n\n**Linearity:** Single employer, explicit skill match, stable progression, no implausible anomalies.'
+2026-10-20 17:48:22,419 
+2026-10-20 17:48:22,420 === AssistantMessage ===
+2026-10-20 17:48:22,420   [tool_use] id=toolu_01CBR4UCYPEAWscpHGHwwVw8 name=StructuredOutput input={'signals': ['All four required skills (Python, distributed systems, PostgreSQL, AWS) explicitly present and demonstrated through concrete responsibilities', '8 years tenure at single company with clear progression from engineer to architect to leader to mentor—no transitions or gaps', 'Job title unchanged despite growing scope, but scope progression is self-evident and explains the anomaly—risk is negligible'], 'pipeline': 'skills_seniority', 'rationale': 'Skills are complete and explicit, seniority is verifiable through a linear, stable progression at one company. Risk analysis would be redundant since the profile shows no unexplained gaps, job-hopping, or date anomalies.'}
+2026-10-20 17:48:22,426 >> harness-appended UserMessage (tool results):
+2026-10-20 17:48:22,426   [tool_result] tool_use_id=toolu_01CBR4UCYPEAWscpHGHwwVw8 content=Structured output provided successfully
+2026-10-20 17:48:22,434 
+2026-10-20 17:48:22,434 === ResultMessage (session summary) ===
+2026-10-20 17:48:22,434 stop_reason=tool_use
+2026-10-20 17:48:22,434 num_turns=2 cost_usd=0.0254
+2026-10-20 17:48:22,435 result: {"signals":["All four required skills (Python, distributed systems, PostgreSQL, AWS) explicitly present and demonstrated through concrete responsibilities","8 years tenure at single company with clear progression from engineer to architect to leader to mentor—no transitions or gaps","Job title unchanged despite growing scope, but scope progression is self-evident and explains the anomaly—risk is negligible"],"pipeline":"skills_seniority","rationale":"Skills are complete and explicit, seniority is verifiable through a linear, stable progression at one company. Risk analysis would be redundant since the profile shows no unexplained gaps, job-hopping, or date anomalies."}
+2026-10-20 17:48:22,744 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-10-20 17:48:22,745 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-10-20 17:48:35,739 
+2026-10-20 17:48:35,740 === AssistantMessage ===
+2026-10-20 17:48:35,740   [thinking] ''
+2026-10-20 17:48:35,962 
+2026-10-20 17:48:35,963 === AssistantMessage ===
+2026-10-20 17:48:35,963   [thinking] ''
+2026-10-20 17:48:36,239 
+2026-10-20 17:48:36,240 === AssistantMessage ===
+2026-10-20 17:48:36,240   [tool_use] id=toolu_01FScaYx9GdvsbiuxK1EfJ18 name=StructuredOutput input={'years_experience': 8, 'seniority_match': 'exceeds', 'rationale': '8+ years of hands-on experience architecting major infrastructure migrations, owning critical systems end-to-end, and mentoring junior engineers clearly exceeds the senior-level bar despite the unchanged job title.'}
+2026-10-20 17:48:36,247 >> harness-appended UserMessage (tool results):
+2026-10-20 17:48:36,247   [tool_result] tool_use_id=toolu_01FScaYx9GdvsbiuxK1EfJ18 content=Structured output provided successfully
+2026-10-20 17:48:36,254 
+2026-10-20 17:48:36,254 === ResultMessage (session summary) ===
+2026-10-20 17:48:36,254 stop_reason=tool_use
+2026-10-20 17:48:36,255 num_turns=2 cost_usd=0.0233
+2026-10-20 17:48:36,255 result: {"years_experience":8,"seniority_match":"exceeds","rationale":"8+ years of hands-on experience architecting major infrastructure migrations, owning critical systems end-to-end, and mentoring junior engineers clearly exceeds the senior-level bar despite the unchanged job title."}
+2026-10-20 17:48:36,348 
+2026-10-20 17:48:36,348 === AssistantMessage ===
+2026-10-20 17:48:36,348   [text] "I'll analyze this resume against the required skills by looking at what the candidate actually demonstrated through their work, not just keyword listings."
+2026-10-20 17:48:36,660 
+2026-10-20 17:48:36,660 === AssistantMessage ===
+2026-10-20 17:48:36,660   [tool_use] id=toolu_01V7D9iXrxsbJXHKyvzjf8Zn name=StructuredOutput input={'skills_found': ['distributed systems', 'PostgreSQL', 'AWS'], 'skills_missing': ['Python']}
+2026-10-20 17:48:36,669 >> harness-appended UserMessage (tool results):
+2026-10-20 17:48:36,669   [tool_result] tool_use_id=toolu_01V7D9iXrxsbJXHKyvzjf8Zn content=Structured output provided successfully
+2026-10-20 17:48:36,677 
+2026-10-20 17:48:36,677 === ResultMessage (session summary) ===
+2026-10-20 17:48:36,677 stop_reason=tool_use
+2026-10-20 17:48:36,678 num_turns=2 cost_usd=0.0246
+2026-10-20 17:48:36,678 result: {"skills_found":["distributed systems","PostgreSQL","AWS"],"skills_missing":["Python"]}
+2026-10-20 17:48:37,192 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-10-20 17:48:49,873 
+2026-10-20 17:48:49,873 === AssistantMessage ===
+2026-10-20 17:48:49,873   [thinking] ''
+2026-10-20 17:48:53,836 
+2026-10-20 17:48:53,836 === AssistantMessage ===
+2026-10-20 17:48:53,836   [text] 'I\'ll read this resume once and identify the signals to select the appropriate pipeline.\n\n**Observable signals:**\n\n1. **Skills presence**: All four required skills explicitly stated (Python, distributed systems, PostgreSQL, AWS) ✓\n2. **Experience level**: 7 years claimed, exceeds 5-year minimum ✓\n3. **Job stability — SEVERE RED FLAG**: 5 different companies in 4 years = 6–10 months per stay. This is extremely frequent job-hopping.\n4. **Unexplained gap — MAJOR RED FLAG**: 14-month employment gap immediately before the resume, with zero explanation provided.\n5. **Credibility — CRITICAL RED FLAG**: "Certified AWS Distributed Systems Architect (2015)" but the training provider was founded in 2018. This certification is **chronologically impossible** — suggests fabrication or gross negligence.\n\n**Analysis:**\n\n- Skills are declared and appear complete\n- **Risk signals are grave and unmissable**: \n  - Extreme job churn (5 companies / 4 years)\n  - Unexplained absence (14 months)\n  - Implausible/fraudulent certification (date impossibility)\n\nThese are not minor gaps — they raise serious questions about reliability, honesty, and commitment. The risk is the *deciding factor* for this profile.\n\n**Pipeline selection: `risk_first`**\n\nThis matches the criterion exactly: "Il curriculum mostra già segnali di rischio evidenti (cambi di lavoro frequentissimi, buchi non spiegati, date o certificazioni implausibili) mentre le skill dichiarate sembrano a posto: il rischio è la domanda decisiva."\n\nThe risk assessment must run first. If the red flags are confirmed as grave (which they appear to be), the process can stop early rather than wasting effort on seniority evaluation.'
+2026-10-20 17:48:55,767 
+2026-10-20 17:48:55,767 === AssistantMessage ===
+2026-10-20 17:48:55,767   [tool_use] id=toolu_016RgvM2X1dSVhTdvUbpKJEj name=StructuredOutput input={'pipeline': 'risk_first', 'rationale': 'Le skill richieste sono dichiarate e sufficienti (7 anni > 5 anni min), ma il curriculum mostra tre segnali di rischio gravi: cambi lavoro frequentissimi (5 aziende in 4 anni), buco di 14 mesi senza spiegazione, certificazione con data implausibile (2015 da provider fondato 2018). Il rischio è decisivo e va valutato per primo.</anionale>\n<parameter name="signals">["Cambi frequentissimi: 5 aziende in 4 anni (6-10 mesi per stay)", "Buco occupazionale di 14 mesi senza spiegazione immediatamente prima della candidatura", "Certificazione AWS del 2015 da provider fondato nel 2018 — data impossibile, suggerisce falsificazione"]'}
+2026-10-20 17:48:55,778 >> harness-appended UserMessage (tool results):
+2026-10-20 17:48:55,778   [tool_result(error)] tool_use_id=toolu_016RgvM2X1dSVhTdvUbpKJEj content=Output does not match required schema: root: must have required property 'signals'
+2026-10-20 17:48:58,368 
+2026-10-20 17:48:58,368 === AssistantMessage ===
+2026-10-20 17:48:58,368   [thinking] ''
+2026-10-20 17:49:00,885 
+2026-10-20 17:49:00,885 === AssistantMessage ===
+2026-10-20 17:49:00,885   [tool_use] id=toolu_01QvmKtb2QXUzfyzLATZzMR1 name=StructuredOutput input={'signals': ['Cambi frequentissimi: 5 aziende in 4 anni (6-10 mesi per stay)', 'Buco occupazionale di 14 mesi senza spiegazione', 'Certificazione AWS impossibile: datata 2015 ma provider fondato nel 2018'], 'pipeline': 'risk_first', 'rationale': 'Le skill richieste sono dichiarate e sufficienti, ma il curriculum mostra tre red flag gravi e evidenti: cambi lavoro frequentissimi (5 aziende in 4 anni), buco di 14 mesi senza spiegazione, certificazione con data implausibile. Il rischio è il fattore decisivo e va valutato per primo.'}
+2026-10-20 17:49:00,889 >> harness-appended UserMessage (tool results):
+2026-10-20 17:49:00,889   [tool_result] tool_use_id=toolu_01QvmKtb2QXUzfyzLATZzMR1 content=Structured output provided successfully
+2026-10-20 17:49:00,896 
+2026-10-20 17:49:00,896 === ResultMessage (session summary) ===
+2026-10-20 17:49:00,897 stop_reason=tool_use
+2026-10-20 17:49:00,897 num_turns=3 cost_usd=0.0359
+2026-10-20 17:49:00,897 result: {"signals":["Cambi frequentissimi: 5 aziende in 4 anni (6-10 mesi per stay)","Buco occupazionale di 14 mesi senza spiegazione","Certificazione AWS impossibile: datata 2015 ma provider fondato nel 2018"],"pipeline":"risk_first","rationale":"Le skill richieste sono dichiarate e sufficienti, ma il curriculum mostra tre red flag gravi e evidenti: cambi lavoro frequentissimi (5 aziende in 4 anni), buco di 14 mesi senza spiegazione, certificazione con data implausibile. Il rischio è il fattore decisivo e va valutato per primo."}
+2026-10-20 17:49:01,220 Using bundled Claude Code CLI: <repo>/.venv_run/lib/python3.14/site-packages/claude_agent_sdk/_bundled/claude
+2026-10-20 17:49:09,531 
+2026-10-20 17:49:09,531 === AssistantMessage ===
+2026-10-20 17:49:09,531   [thinking] ''
+2026-10-20 17:49:09,743 
+2026-10-20 17:49:09,744 === AssistantMessage ===
+2026-10-20 17:49:09,744   [text] "I'll analyze this resume timeline for red flags and concerning patterns."
+2026-10-20 17:49:11,755 
+2026-10-20 17:49:11,755 === AssistantMessage ===
+2026-10-20 17:49:11,755   [tool_use] id=toolu_016S51wZcpZAj5dKDyDZWiou name=StructuredOutput input={'red_flags': ['Certification dated 2015 from institution founded in 2018 — chronologically impossible; indicates either resume error, falsification, or misreporting of training source', 'Frequent job-hopping: five employers in four years (6–10 month average tenure) suggests instability, poor retention, or underlying performance/fit issues', '14-month unexplained employment gap immediately preceding current position — substantial break without stated reason raises questions about termination, performance, health, or career-change struggles', 'Gap + job-hopping correlation: the pattern of short tenures followed by a long gap suggests escalating employment difficulty rather than isolated incidents'], 'severity': 'high'}
+2026-10-20 17:49:11,762 >> harness-appended UserMessage (tool results):
+2026-10-20 17:49:11,762   [tool_result] tool_use_id=toolu_016S51wZcpZAj5dKDyDZWiou content=Structured output provided successfully
+2026-10-20 17:49:11,769 
+2026-10-20 17:49:11,769 === ResultMessage (session summary) ===
+2026-10-20 17:49:11,769 stop_reason=tool_use
+2026-10-20 17:49:11,770 num_turns=2 cost_usd=0.0407
+2026-10-20 17:49:11,770 result: {"red_flags":["Certification dated 2015 from institution founded in 2018 — chronologically impossible; indicates either resume error, falsification, or misreporting of training source","Frequent job-hopping: five employers in four years (6–10 month average tenure) suggests instability, poor retention, or underlying performance/fit issues","14-month unexplained employment gap immediately preceding current position — substantial break without stated reason raises questions about termination, performance, health, or career-change struggles","Gap + job-hopping correlation: the pattern of short tenures followed by a long gap suggests escalating employment difficulty rather than isolated incidents"],"severity":"high"}
